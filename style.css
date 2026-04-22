@@ -1,0 +1,288 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+}
+
+/* HEADER LIGHT */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 78px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    transform: translateY(3px);
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    display: block;
+}
+
+/* NAV */
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #111827;
+}
+
+nav a:hover {
+    color: #f59e0b;
+}
+
+/* HERO */
+
+.hero {
+    padding: 90px 0 70px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.9fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 8px 14px;
+    background: rgba(245, 158, 11, 0.12);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: 999px;
+}
+
+/* TEXT */
+
+h1 {
+    font-size: 56px;
+    line-height: 1.05;
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.hero-text,
+.section-text,
+.card p,
+.advantage p,
+.contact-section p,
+.contact-list li {
+    color: #cbd5e1;
+}
+
+/* BUTTONS */
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 22px;
+    border-radius: 14px;
+    font-weight: 700;
+}
+
+.btn-primary {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.btn-secondary {
+    border: 1px solid rgba(255,255,255,0.15);
+    color: #fff;
+}
+
+/* CARDS */
+
+.hero-card,
+.card,
+.contact-form {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 24px;
+    padding: 28px;
+}
+
+.hero-card ul {
+    margin-left: 20px;
+    display: grid;
+    gap: 10px;
+    color: #cbd5e1;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 80px 0;
+}
+
+.section-dark {
+    background: #111827;
+}
+
+.cards-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.card.dark {
+    background: rgba(255,255,255,0.03);
+}
+
+/* ADVANTAGES */
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.advantage {
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.advantage span {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #f59e0b;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.contact-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(15,23,42,0.65);
+    color: #fff;
+    font-size: 16px;
+}
+
+.full {
+    width: 100%;
+    border: 0;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 24px 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #94a3b8;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    .hero-grid,
+    .cards-3,
+    .advantages,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        display: none;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .footer-row {
+        flex-direction: column;
+    }
+}
